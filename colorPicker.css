@@ -1,0 +1,37 @@
+
+body{
+    margin:0;
+}
+.color-picker{
+    min-height:100vh;
+    height:100%;
+    width:100vw;
+    display: flex;
+}
+.box1{
+    width:100px;
+    height:100px;
+    border-radius: 10px;
+}
+
+.hexcoder{
+    background-color: #222222;
+    padding:20px;
+    border-radius: 8px;
+    color:#fff;
+    
+}
+#button1{
+    background-color: #e0e0e0;
+}
+#button2{
+    background-color: #6fcf97;
+}
+
+#button3{
+    background-color: #56ccf2;
+}
+
+#button4{
+    background-color: #bb6bd9;
+}
